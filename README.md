@@ -1,24 +1,41 @@
-# Pixel Perfect Replica
+# Bscent
 
-Implement exactly the screenshot and nothing else
+Landing page / vitrine digital da **Bscent**, marca de fragrâncias: apresentação dos produtos, benefícios, depoimentos, FAQ e modal de compra.
 
-This project was built with [Lovable](https://lovable.dev).
+## Stack
 
-## Build with Lovable
+- **React + TypeScript**
+- **Vite** (build e dev server)
+- **TanStack Router** (rotas)
+- **Tailwind CSS** + componentes **shadcn/ui** (Radix)
+- **React Hook Form + Zod** (formulários e validação)
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/829b5cad-3c5a-4f41-8f42-1fb1e480cabc).
+## Estrutura
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```text
+src/components/bscent/  Seções da página (Header, FAQ, BuyModal etc.)
+src/components/ui/      Componentes de UI reutilizáveis
+src/routes/             Rotas da aplicação
+public/                 Assets públicos
+assets/                 Identidade visual da marca
 ```
+
+## Como rodar localmente
+
+Pré-requisito: Node.js 18+.
+
+```bash
+npm install
+npm run dev     # http://localhost:5173
+```
+
+Build de produção:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Autor
+
+Anthony Biffi — https://anthonybiffi.dev.br
